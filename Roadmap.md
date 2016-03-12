@@ -1,8 +1,9 @@
 ## Alpha 4
 
-1. Fix errors on deleting related objects.
-2. Fix errors with cache rebuilding on changing related objects. Now cached version of the parent object remains intact on child object changing.
-3. Option to specify view for the object. If view for the object is not specified, view for the class (default view) is used instead. Now we only can specify view for the class.
+1. Move to ExtCore 1.0.0-alpha6.
+2. Fix errors on deleting related objects.
+3. Fix errors with cache rebuilding on changing related objects. Now cached version of the parent object remains intact on child object changing.
+4. Option to specify view for the object. If view for the object is not specified, view for the class (default view) is used instead. Now we only can specify view for the class.
 
 ## Alpha 5
 
