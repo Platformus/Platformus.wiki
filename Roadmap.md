@@ -1,11 +1,16 @@
-## Alpha 6
+## Alpha 7
 
 1. Strongly typed objects. API to read and write objects as real strongly typed objects.
 
-## Alpha 5
+## Alpha 6
 
 1. Classes inheritance (copying members and data sources from parent to child class).
 2. Option to combine into one list objects with the same parent class.
+3. Images processing.
+
+## Alpha 5
+
+1. ~~Move to ExtCore 1.0.0-alpha8.~~
 
 ## Alpha 4
 
