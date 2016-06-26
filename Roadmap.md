@@ -4,9 +4,9 @@
 
 ## Alpha 6
 
-1. Classes inheritance (copying members and data sources from parent to child class).
-2. Option to combine into one list objects with the same parent class.
-3. Images processing.
+1. ~~Add classes inheritance (copying members and data sources from parent to child class).~~
+2. ~~Add images data type for properties.~~
+3. ~~Add localizable and culture neutral properties.~~
 
 ## Alpha 5
 
