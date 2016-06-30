@@ -1,18 +1,22 @@
-## Alpha 7
+## Alpha 8
 
 1. Strongly typed objects. API to read and write objects as real strongly typed objects.
 
-## Alpha 6
+## Alpha 7 (fixed)
+
+1. Strongly typed objects. API to read and write objects as real strongly typed objects.
+
+## Alpha 6 (fixed)
 
 1. ~~Add classes inheritance (copying members and data sources from parent to child class).~~
 2. ~~Add images data type for properties.~~
 3. ~~Add localizable and culture neutral properties.~~
 
-## Alpha 5
+## Alpha 5 (fixed)
 
 1. ~~Move to ExtCore 1.0.0-alpha8.~~
 
-## Alpha 4
+## Alpha 4 (fixed)
 
 1. ~~Move to ExtCore 1.0.0-alpha7.~~
 2. ~~Fix errors on deleting related objects.~~
